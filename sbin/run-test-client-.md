@@ -3,7 +3,7 @@ NAME
         run-test-client - Run a client container counterpart to the run-test-server container
 
 SYNOPSIS
-        run-test-client [-u|--user=uid:gid] [-s|--server=svcont]
+        run-test-client [-u|--user=uid:gid] [-s|--server=svcont] command...
         run-test-client -h|--help
         
 
@@ -12,8 +12,18 @@ DESCRIPTION
         started using run-test-server and runs the "NCAR/sftp-server" test
         suite.
 
-        This script is intentionally simple to act as a guide to writing other
-        client test scripts.
+        The client container uses the "sftp-cl-entrypoint.rc" as part of its
+        ENTRYPOINT, and uses "sbin/sftp-client-shell" to run the final
+        command. This implies that:
+
+          - the command is run from the ncar/sftp-server work directory;
+          - special environment variables defined by the sftp-server package
+            are set (see ENVIRONMENT  below);
+          - if a command is provided on the command line, the command is
+            executed in the client container; otherwise, if standard input is
+            attached to a terminal, an interactive shell is created in the
+            client container; otherwise, all known ncar/sftp-server test
+            scripts are run.
 
         The following arguments are supported:
 
@@ -33,4 +43,31 @@ DESCRIPTION
         -n|--network=network
             The name of the network to use. Default is "<container>_net".
 
+ENVIRONMENT
+        The following special environment variables are all set automatically
+        in the client container:
+
+        SFTP_PORT
+            The SFTP server container network port to connect to.
+
+        SFTP_SERVER
+            The name of the SFTP server container
+
+        SFTP_SERVER_IS_UP
+            Set to "yes" if and only if "sbin/sftp-client-shell" detected
+            that the SFTP server is up.
+
+        SFTPGROUP
+        SFTPGROUPID
+        SFTPUSER
+        SFTPUSERID
+            The group/user names/id of the user to log in as on the SFTP server
+
+        ID_ED25519
+        ID_RSA
+        ID_ECDSA
+             The paths to SSH identity files for the various key types.
+            
+
+Checking for container "testsftp"
 ```

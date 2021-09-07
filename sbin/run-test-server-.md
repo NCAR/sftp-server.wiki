@@ -1,6 +1,6 @@
 ```text
 NAME            
-        run-test-server - Start a test SFTP instance with temporary keys
+        run-test-server - Start a test SFTP server container with temporary keys
 
 SYNOPSIS
         run-test-server [-u|--user=uid:gid] [-s|--server=container]
