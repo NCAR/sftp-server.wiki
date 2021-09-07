@@ -3,7 +3,8 @@ NAME
         run-test-client - Run a client container counterpart to the run-test-server container
 
 SYNOPSIS
-        run-test-client [-u|--user=uid:gid] [-s|--server=svcont] command...
+        run-test-client [-u|--user=uid:gid] [-s|--server=svcont] [-n|--network=network]
+                 [-i|--image=clientimage] command...
         run-test-client -h|--help
         
 
@@ -16,7 +17,8 @@ DESCRIPTION
         ENTRYPOINT, and uses "sbin/sftp-client-shell" to run the final
         command. This implies that:
 
-          - the command is run from the ncar/sftp-server work directory;
+          - if no alternate docker image is specified, the command will run
+            in the /usr/local/sftp-server directory;
           - special environment variables defined by the sftp-server package
             are set (see ENVIRONMENT  below);
           - if a command is provided on the command line, the command is
@@ -35,13 +37,17 @@ DESCRIPTION
             use. Default is sweetuser:sftp. This must match the corresponding
             argument passed to "run-test-server".
 
-        -s|--server=name
+        -s|--server=svcont
             The name to assign to the SFTP server container; if not given,
             "testsftp" is used. This must match the corresponding
             argument passed to "run-test-server".
 
         -n|--network=network
-            The name of the network to use. Default is "<container>_net".
+            The name of the docker network to use. Default is "<svcont>_net".
+
+        -i|--image=clientimage
+            The name of the docker image to use for the client container.
+            Default is "ncar/sftp-server:latest".
 
 ENVIRONMENT
         The following special environment variables are all set automatically
