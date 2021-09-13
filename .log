@@ -51,31 +51,31 @@ Done
 Final /usr/local/sftp-server/gendoc:
 /usr/local/sftp-server/gendoc:
 total 32
-drwxr-xr-x 4 sftp root 4096 Sep 10 08:52 .
-drwxr-xr-x 1 root root 4096 Sep 10 08:52 ..
--rw-r--r-- 1 root root 2323 Sep 10 08:52 .log
-drwxr-xr-x 2 root root 4096 Sep 10 08:52 .tmp.d
--rw-r--r-- 1 root root 1044 Sep 10 08:52 Home.md
--rw-r--r-- 1 root root 5307 Sep 10 08:52 TestingSupport-.md
-drwxr-xr-x 2 root root 4096 Sep 10 08:52 sbin
+drwxr-xr-x 4 sftp root 4096 Sep 13 13:31 .
+drwxr-xr-x 1 root root 4096 Sep 13 13:31 ..
+-rw-r--r-- 1 root root 2323 Sep 13 13:31 .log
+drwxr-xr-x 2 root root 4096 Sep 13 13:31 .tmp.d
+-rw-r--r-- 1 root root 1044 Sep 13 13:31 Home.md
+-rw-r--r-- 1 root root 5307 Sep 13 13:31 TestingSupport-.md
+drwxr-xr-x 2 root root 4096 Sep 13 13:31 sbin
 
 /usr/local/sftp-server/gendoc/.tmp.d:
 total 16
-drwxr-xr-x 2 root root 4096 Sep 10 08:52 .
-drwxr-xr-x 4 sftp root 4096 Sep 10 08:52 ..
--rw-r--r-- 1 root root  244 Sep 10 08:52 tmp.sorted
--rw-r--r-- 1 root root  894 Sep 10 08:52 workfile
+drwxr-xr-x 2 root root 4096 Sep 13 13:31 .
+drwxr-xr-x 4 sftp root 4096 Sep 13 13:31 ..
+-rw-r--r-- 1 root root  244 Sep 13 13:31 tmp.sorted
+-rw-r--r-- 1 root root  894 Sep 13 13:31 workfile
 
 /usr/local/sftp-server/gendoc/sbin:
 total 44
-drwxr-xr-x 2 root root 4096 Sep 10 08:52 .
-drwxr-xr-x 4 sftp root 4096 Sep 10 08:52 ..
--rw-r--r-- 1 root root  455 Sep 10 08:52 getAuthKeys-.md
--rw-r--r-- 1 root root  626 Sep 10 08:52 make-ssh-key-parms-.md
--rw-r--r-- 1 root root 2831 Sep 10 08:52 run-test-client-.md
--rw-r--r-- 1 root root 2158 Sep 10 08:52 run-test-server-.md
--rw-r--r-- 1 root root 1251 Sep 10 08:52 sftp-cl-entrypoint-.md
--rw-r--r-- 1 root root 1504 Sep 10 08:52 sftp-client-shell-.md
--rw-r--r-- 1 root root  591 Sep 10 08:52 sftp-sv-entrypoint-.md
--rw-r--r-- 1 root root 2042 Sep 10 08:52 ssh-key-init-.md
--rw-r--r-- 1 root root  861 Sep 10 08:52 ssh-keysync-.md
+drwxr-xr-x 2 root root 4096 Sep 13 13:31 .
+drwxr-xr-x 4 sftp root 4096 Sep 13 13:31 ..
+-rw-r--r-- 1 root root  455 Sep 13 13:31 getAuthKeys-.md
+-rw-r--r-- 1 root root  626 Sep 13 13:31 make-ssh-key-parms-.md
+-rw-r--r-- 1 root root 2874 Sep 13 13:31 run-test-client-.md
+-rw-r--r-- 1 root root 2158 Sep 13 13:31 run-test-server-.md
+-rw-r--r-- 1 root root 1251 Sep 13 13:31 sftp-cl-entrypoint-.md
+-rw-r--r-- 1 root root 1503 Sep 13 13:31 sftp-client-shell-.md
+-rw-r--r-- 1 root root  591 Sep 13 13:31 sftp-sv-entrypoint-.md
+-rw-r--r-- 1 root root 2042 Sep 13 13:31 ssh-key-init-.md
+-rw-r--r-- 1 root root  861 Sep 13 13:31 ssh-keysync-.md

@@ -53,6 +53,9 @@ ENVIRONMENT
         The following special environment variables are all set automatically
         in the client container:
 
+        SFTP_CLIENT
+            Set to 1.
+
         SFTP_PORT
             The SFTP server container network port to connect to.
 

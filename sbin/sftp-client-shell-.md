@@ -10,8 +10,8 @@ DESCRIPTION
         that tests connectivity to a "sftp-server" container.
  
         The container must source "sftp-cl-entrypoint.rc" as part of its
-        ENTRYPOINT, and the SFTP_SERVER environment variable must be set to
-        the name of the sftp server host/container.
+        ENTRYPOINT.  The SFTP_SERVER environment variable should be set to
+        the name of the SFTP server host/container.
 
         If no arguments are provided and the INTERACTIVE environment variable
         has a "truthy" value, this script assumes it is being run from docker
