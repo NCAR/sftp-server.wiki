@@ -49,6 +49,11 @@ DESCRIPTION
             under /run/secrets/<package>/client/test. Default is
             "sftp-server".
 
+        -w|--wait=secs
+            Do not return until the server container is listening for
+            connections or the number of secons have elapsed; in the later
+            case, kill the container and return an error.
+
         -h|--help
             Display help text and exit.
 
