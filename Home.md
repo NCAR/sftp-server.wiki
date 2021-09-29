@@ -3,10 +3,10 @@
 Many documents in the wiki are generated automatically when a new version
 of NCAR/sftp-server is released.
 
-The latest build version is **1.0.12**.
+The latest build version is **1.0.13**.
 
 - [Intro](./Intro-) - SFTP Server Container
-- [TestingSupport](./TestingSupport-) - Running Tests Against a sftp-server Server Container
+- [Testing-Support](./Testing-Support-) - Running Tests Against a sftp-server Server Container
 - sbin/
   - [getAuthKeys](./getAuthKeys-) - An AuthorizedKeysCommand script
   - [make-ssh-key-parms](./make-ssh-key-parms-) - Define convenient parmdb parameters for SSH keys

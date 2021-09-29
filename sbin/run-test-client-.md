@@ -4,7 +4,7 @@ NAME
 
 SYNOPSIS
         run-test-client [-u|--user=uid:gid] [-s|--server=svcont] [-n|--network=network]
-                 [-i|--image=clientimage] command...
+                 [-i|--image=clientimage] [-d|--data=datacont] command...
         run-test-client -h|--help
         
 
@@ -48,6 +48,11 @@ DESCRIPTION
         -i|--image=clientimage
             The name of the docker image to use for the client container.
             Default is "ncar/sftp-server:latest".
+
+        -d|--data=datacont
+            An optional container that defines the /var/data volume; the
+            "docker create" command for the client container will include
+            "--volumes-from <datacont>".
 
 ENVIRONMENT
         The following special environment variables are all set automatically
