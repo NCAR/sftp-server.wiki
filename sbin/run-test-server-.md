@@ -4,7 +4,7 @@ NAME
 
 SYNOPSIS
         run-test-server [-u|--user=user:grp] [-s|--server=svcont] [-n|--network=network]
-                 [-p|--package=clientpackage]
+                 [-i|--image=clientimage]
         run-test-server [-h|--help]
         
 
@@ -21,11 +21,12 @@ DESCRIPTION
         A client container can access the generated keys if the
         "--volumes-from <containername>" argument is included in the
         "docker run" command. Specifically, the volumes shared from
-        the server container include "/run/secrets", and "/mnt"; the
-        former contains the shared keys, and the later is the volume that
-        SFTP will serve: this allows a client to bypass the SFTP interface to
-        either seed the data that can be downloaded or verify data that is
-        uploaded. See "run-test-client".
+        the server container include "/run/secrets" (which contains shared
+        keys), "/mnt" (which is the volume that SFTP will serve), and
+        "/var/data" (which is not used by the sftp server, but is ofter used
+        by other containers). Note that since "/mnt" is shared, a client can
+        bypass the SFTP interface to either seed the data that can be
+        downloaded or verify data that is uploaded. See "run-test-client".
 
         This script intentionally shuns volume mounts and docker-compose.
         It is designed for testing in remote CI environments (CircleCI in
@@ -44,10 +45,12 @@ DESCRIPTION
         -n|--network=network
             The name of the network to use. Default is "<container>_net".
 
-        -p|--package=clientpackage
-            The name of the client package. The client keys will be installed
-            under /run/secrets/<package>/client/test. Default is
-            "sftp-server".
+        -i|--image=clientimage
+            The name of the docker image that will be used for the client
+            container. The image must either be based on "ncar/sftp-server",
+            or be based on "ncar/sweet" and have "ncar/sftp-server" scripts
+            installed under "/usr/local/sftp-server". Default is
+            "ncar/sftp-server"
 
         -w|--wait=secs
             Do not return until the server container is listening for

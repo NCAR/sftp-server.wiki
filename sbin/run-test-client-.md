@@ -4,14 +4,16 @@ NAME
 
 SYNOPSIS
         run-test-client [-u|--user=uid:gid] [-s|--server=svcont] [-n|--network=network]
-                 [-i|--image=clientimage] [-d|--data=datacont] command...
+                 [-i|--image=clientimage] command...
         run-test-client -h|--help
         
 
 DESCRIPTION
         Start a test SFTP client container that connects to a container
         started using run-test-server and runs the "NCAR/sftp-server" test
-        suite.
+        suite. The client container gets its volumes from the server container
+        (using the "--volumes-from" docker create option); the volumes include
+        "/run/secrets", "/mnt", and "/var/data".
 
         The client container uses the "sftp-cl-entrypoint.rc" as part of its
         ENTRYPOINT, and uses "sbin/sftp-client-shell" to run the final
@@ -49,10 +51,8 @@ DESCRIPTION
             The name of the docker image to use for the client container.
             Default is "ncar/sftp-server:latest".
 
-        -d|--data=datacont
-            An optional container that defines the /var/data volume; the
-            "docker create" command for the client container will include
-            "--volumes-from <datacont>".
+        -d|--detach
+            If given, the container will run detached.
 
 ENVIRONMENT
         The following special environment variables are all set automatically
