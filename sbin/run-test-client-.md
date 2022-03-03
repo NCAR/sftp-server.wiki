@@ -3,8 +3,8 @@ NAME
         run-test-client - Run a client container counterpart to the run-test-server container
 
 SYNOPSIS
-        run-test-client [-u|--user=uid:gid] [-s|--server=svcont] [-n|--network=network]
-                 [-i|--image=clientimage] command...
+        run-test-client [-u|--user=uid:gid] [-s|--server=svcont] [-c|--client=clcont]
+                 [-n|--network=network] [-i|--image=clientimage] command...
         run-test-client -h|--help
         
 
@@ -54,6 +54,13 @@ DESCRIPTION
         -d|--detach
             If given, the container will run detached.
 
+        --rm
+            If given, the container will removed when it stops.
+
+        -c|--client=clcont
+            If given, the name to assign to the client container. Default is
+            the server container name with "_cl" appended.
+
 ENVIRONMENT
         The following special environment variables are all set automatically
         in the client container:
@@ -81,7 +88,13 @@ ENVIRONMENT
         ID_RSA
         ID_ECDSA
              The paths to SSH identity files for the various key types.
-            
+
+        The following environment variables will be copied to the script's
+        environment to the client container environment:
+
+        STDOUT
+        STDERR
+             Names of standard output and erorr files.
 
 Checking for container "testsftp"
 ```
