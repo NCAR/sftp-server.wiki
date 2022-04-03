@@ -1,10 +1,10 @@
 ```text
-NAME
+NAME            
         ssh-keysync - Generate SSH keys for client/server containers
 
 SYNOPSIS
-        ssh-keysync [-h|--help]
-        
+        ssh-keysync -c|--client=name
+        ssh-keysync -h|--help
 
 DESCRIPTION
         This script will generate SSH keypairs for either the server or client
@@ -22,8 +22,15 @@ DESCRIPTION
         with the expectation that the volume mounted to /mnt will
         be used subsequently as $SECRETS_VOL in other containers.
 
-        If the -h|--help option is given, the script will display help
-        text and quit.
+        The following flags are supported:
 
+        -c|--client=name
+            Create user keypairs with names of the form "<name>-id_<type>",
+            where <name> is the given name and <type> is one of the supported
+            keytypes. By convention, <name> should be a username. If this
+            option is not included, the username of the executing user is used.
+
+        -h|--help
+             Disply help text and quit.
 
 ```

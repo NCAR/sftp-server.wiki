@@ -3,8 +3,8 @@ NAME
         run-test-server - Start a test SFTP server container with temporary keys
 
 SYNOPSIS
-        run-test-server [-u|--user=user:grp] [-s|--server=svcont] [-n|--network=network]
-                 [-i|--image=clientimage]
+        run-test-server [-u|--user=user:grp] [-l|--login=name] [-s|--server=svcont]
+                 [-n|--network=network] [-i|--image=clientimage]
         run-test-server [-h|--help]
         
 
@@ -36,7 +36,11 @@ DESCRIPTION
 
         -u|--user=user:grp
             If given, the username:groupname or uid:gid that the client will
-            use. Default is sweetuser:sftp.
+            run as. Default is sweetuser:sftp.
+
+        -l|--login=name
+            If given, the name the client will log in as; this is part of the
+            name of eack the client keypair. Default is sweetuser.
 
         -s|--server=svcont
             The name to assign to the SFTP server container; if not given,
