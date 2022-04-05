@@ -3,7 +3,7 @@
 Many documents in the wiki are generated automatically when a new version
 of NCAR/sftp-server is released.
 
-The latest build version is **1.0.22**.
+The latest build version is **1.0.23**.
 
 - [Intro](./Intro-) - SFTP Server Container
 - [Testing-Support](./Testing-Support-) - Running Tests Against a sftp-server Server Container
@@ -17,5 +17,3 @@ The latest build version is **1.0.22**.
   - [sftp-sv-entrypoint](./sftp-sv-entrypoint-) - ENTRYPOINT script for sftp-server
   - [ssh-key-init](./ssh-key-init-) - Set up ssh key files for a container
   - [ssh-keysync](./ssh-keysync-) - Generate SSH keys for client/server containers
-- tbin/
-  - [run-all-tests](./run-all-tests-) - Run unit and integration test suite with minimal dependencies
