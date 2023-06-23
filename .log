@@ -1,1 +1,85 @@
-/bin/sh: 1: /usr/local/sweet/sbin/gendoc: not found
+REPO=NCAR/sftp-server DOCDIR=/usr/local/sftp-server/gendoc INARGS=Intro.md Testing-Support.md sbin tbin
+Copying ./Intro.md Markdown file
+Copying ./Testing-Support.md Markdown file
+Executing ./sbin/getAuthKeys with --help arg...
+          ./sbin/getAuthKeys produced non-Markdown help text
+Executing ./sbin/make-ssh-key-parms with --help arg...
+          ./sbin/make-ssh-key-parms produced non-Markdown help text
+Executing ./sbin/run-test-client with --help arg...
+          ./sbin/run-test-client produced non-Markdown help text
+Executing ./sbin/run-test-server with --help arg...
+          ./sbin/run-test-server produced non-Markdown help text
+Copying ./sbin/sftp-cl-entrypoint.md Markdown file
+Executing ./sbin/sftp-client-shell with --help arg...
+          ./sbin/sftp-client-shell produced non-Markdown help text
+Copying ./sbin/sftp-sv-entrypoint.md Markdown file
+Executing ./sbin/ssh-key-init with --help arg...
+          ./sbin/ssh-key-init produced non-Markdown help text
+Executing ./sbin/ssh-keysync with --help arg...
+          ./sbin/ssh-keysync produced non-Markdown help text
+Executing ./tbin/mock-ssh-keygen with --help arg...
+          ./tbin/mock-ssh-keygen did not produce help text
+Executing ./tbin/run-sftp-tests with --help arg...
+          ./tbin/run-sftp-tests did not produce help text
+Executing ./tbin/test-connect.sh with --help arg...
+          ./tbin/test-connect.sh did not produce help text
+Executing ./tbin/test-make-ssh-key-parms.sh with --help arg...
+          ./tbin/test-make-ssh-key-parms.sh did not produce help text
+Executing ./tbin/test-ssh-key-init.sh with --help arg...
+          ./tbin/test-ssh-key-init.sh did not produce help text
+Committing ./sbin/getAuthKeys-.md
+Committing ./sbin/run-test-server-.md
+Committing ./sbin/sftp-sv-entrypoint-.md
+Committing ./sbin/ssh-key-init-.md
+Committing ./sbin/run-test-client-.md
+Committing ./sbin/sftp-client-shell-.md
+Committing ./sbin/make-ssh-key-parms-.md
+Committing ./sbin/sftp-cl-entrypoint-.md
+Committing ./sbin/ssh-keysync-.md
+Committing ./Intro-.md
+Committing ./Testing-Support-.md
+MD_FILE_LIST: Intro-.md
+Testing-Support-.md
+sbin/getAuthKeys-.md
+sbin/make-ssh-key-parms-.md
+sbin/run-test-client-.md
+sbin/run-test-server-.md
+sbin/sftp-cl-entrypoint-.md
+sbin/sftp-client-shell-.md
+sbin/sftp-sv-entrypoint-.md
+sbin/ssh-key-init-.md
+sbin/ssh-keysync-.md
+Producing index...
+Done
+Final /usr/local/sftp-server/gendoc:
+/usr/local/sftp-server/gendoc:
+total 44
+drwxr-xr-x 1 sftp sftp 4096 Jun 23 11:50 .
+drwxr-xr-x 1 root root 4096 Jun 23 11:50 ..
+-rw-r--r-- 1 root root 2402 Jun 23 11:50 .log
+drwxr-xr-x 2 root root 4096 Jun 23 11:50 .tmp.d
+-rw-r--r-- 1 root root 1090 Jun 23 11:50 Home.md
+-rw-r--r-- 1 root root  606 Jun 23 11:50 Intro-.md
+-rw-r--r-- 1 root root 8549 Jun 23 11:50 Testing-Support-.md
+drwxr-xr-x 2 root root 4096 Jun 23 11:50 sbin
+
+/usr/local/sftp-server/gendoc/.tmp.d:
+total 16
+drwxr-xr-x 2 root root 4096 Jun 23 11:50 .
+drwxr-xr-x 1 sftp sftp 4096 Jun 23 11:50 ..
+-rw-r--r-- 1 root root  255 Jun 23 11:50 tmp.sorted
+-rw-r--r-- 1 root root  940 Jun 23 11:50 workfile
+
+/usr/local/sftp-server/gendoc/sbin:
+total 44
+drwxr-xr-x 2 root root 4096 Jun 23 11:50 .
+drwxr-xr-x 1 sftp sftp 4096 Jun 23 11:50 ..
+-rw-r--r-- 1 root root  455 Jun 23 11:50 getAuthKeys-.md
+-rw-r--r-- 1 root root  626 Jun 23 11:50 make-ssh-key-parms-.md
+-rw-r--r-- 1 root root 3611 Jun 23 11:50 run-test-client-.md
+-rw-r--r-- 1 root root 3038 Jun 23 11:50 run-test-server-.md
+-rw-r--r-- 1 root root 1251 Jun 23 11:50 sftp-cl-entrypoint-.md
+-rw-r--r-- 1 root root 1503 Jun 23 11:50 sftp-client-shell-.md
+-rw-r--r-- 1 root root 1028 Jun 23 11:50 sftp-sv-entrypoint-.md
+-rw-r--r-- 1 root root 2042 Jun 23 11:50 ssh-key-init-.md
+-rw-r--r-- 1 root root 1240 Jun 23 11:50 ssh-keysync-.md

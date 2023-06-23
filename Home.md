@@ -3,7 +3,7 @@
 Many documents in the wiki are generated automatically when a new version
 of NCAR/sftp-server is released.
 
-The latest build version is **1.1.1**.
+The latest build version is **1.1.3**.
 
 - [Intro](./Intro-) - SFTP Server Container
 - [Testing-Support](./Testing-Support-) - Running Tests Against a sftp-server Server Container
